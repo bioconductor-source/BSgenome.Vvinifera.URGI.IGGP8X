@@ -1,0 +1,8 @@
+{
+  "filename": "BSgenome.Vvinifera.URGI.IGGP8X_0.1.tar.gz",
+  "maintainer": "Timothee Flutre <timothee.flutre@supagro.inra.fr>",
+  "package": "BSgenome.Vvinifera.URGI.IGGP8X",
+  "source_ver": "src/contrib/BSgenome.Vvinifera.URGI.IGGP8X_0.1.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/BSgenome.Vvinifera.URGI.IGGP8X_0.1.tar.gz",
+  "version": "0.1"
+}
